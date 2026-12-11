@@ -1,0 +1,20 @@
+{
+	"schemaVersion": 1,
+	"id": "commandlogger",
+	"version": "${version}",
+	"name": "Command Logger",
+	"description": "Ghi lai moi lenh ban go vao file .minecraft/command_log.txt (kem gio va ten server).",
+	"authors": ["Ako Lumine"],
+	"license": "CC0-1.0",
+	"icon": "assets/commandlogger/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": ["com.akolumine.commandlogger.CommandLoggerClient"]
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
